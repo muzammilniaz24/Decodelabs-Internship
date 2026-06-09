@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover the stunning landscapes, historical sites, and hospitality of Pakistan. Planning guides, weather forecasts, and destinations.">
+  <meta name="keywords" content="Pakistan Tourism, Hunza Valley, Fairy Meadows, Lahore Fort, Travel Guide, Karakoram">
+  <title>Safar-e-Pakistan | Travel &amp; Tourism</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Main Header & Navigation -->
+  <header class="header" id="header">
+    <nav class="navbar" aria-label="Main Navigation">
+      <a href="#hero" class="logo">
+        <div class="logo-circle" aria-hidden="true"></div>
+        <span class="logo-text">Safar-e-Pakistan</span>
+      </a>
+
+      <!-- Hamburger toggle for mobile drawer menu -->
+      <button class="hamburger" id="hamburger" aria-expanded="false" aria-label="Toggle navigation menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <!-- Navigation Drawer -->
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#hero" class="nav-link active">Home</a></li>
+        <li><a href="#destinations" class="nav-link">Destinations</a></li>
+        <li><a href="#heritage" class="nav-link">Our Heritage</a></li>
+        <li><a href="#guide" class="nav-link">Travel Guide</a></li>
+        <li><a href="#enquiry" class="nav-link">Plan Trip</a></li>
+        <li><a href="#enquiry" class="btn btn-primary nav-cta">Book Now</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Core Layout Landmark -->
+  <main>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero" aria-label="Welcome Banner">
+      <div class="hero-box">
+        <span class="hero-tag">Explore the Unexplored</span>
+        <h1 class="hero-title">Experience the Land of Adventure &amp; Hospitality</h1>
+        <p class="hero-subtitle">From the high mountain passes of the Karakoram to the historical lanes of Lahore, Pakistan is ready to be discovered.</p>
+        <div class="hero-actions">
+          <a href="#destinations" class="btn btn-primary">Explore Destinations</a>
+          <a href="#enquiry" class="btn btn-secondary">Enquire Now</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Grid Container splits main column from sidebar -->
+    <div class="layout-wrapper">
+      
+      <!-- Main Narrative Column -->
+      <div class="main-content">
+        
+        <!-- Featured Destinations Spots -->
+        <section id="destinations" class="destination-section" aria-label="Featured Destinations">
+          <span class="section-tagline">Curated Packages</span>
+          <h2 class="section-title">Popular Destinations</h2>
+
+          <div class="cards-grid">
+            
+            <!-- Spot 1: Hunza Valley -->
+            <article class="card">
+              <div class="card-img-wrap">
+                <img src="images/hunza_valley.png" alt="Turquoise river winding under mountain walls in Hunza Valley" class="card-img" loading="lazy">
+                <span class="card-tag">Northern Valleys</span>
+              </div>
+              <div class="card-body">
+                <div class="card-meta">7 Days Trip &bull; ★ 4.9 Rating</div>
+                <h3 class="card-title">Hunza Valley: Mountain Paradise</h3>
+                <p class="card-text">Gaze upon towering snow-covered peaks like Rakaposhi, walk through beautiful apricot orchards, and meet the warm, legendary people of Hunza.</p>
+                <div class="card-footer">
+                  <div class="card-price">
+                    <span class="card-price-label">Starts from</span>
+                    $550/person
+                  </div>
+                  <a href="#enquiry" class="card-link" aria-label="Plan trip to Hunza Valley">
+                    Plan Trip
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Spot 2: Fairy Meadows -->
+            <article class="card">
+              <div class="card-img-wrap">
+                <img src="images/fairy_meadows.png" alt="Alpine green meadows looking up to Nanga Parbat mountain wall" class="card-img" loading="lazy">
+                <span class="card-tag">Gilgit-Baltistan</span>
+              </div>
+              <div class="card-body">
+                <div class="card-meta">5 Days Trip &bull; ★ 4.8 Rating</div>
+                <h3 class="card-title">Fairy Meadows &amp; Nanga Parbat</h3>
+                <p class="card-text">Hike through dense pine forests to arrive at gorgeous green pastures. Stand directly in front of the giant Nanga Parbat peak and sleep under the stars.</p>
+                <div class="card-footer">
+                  <div class="card-price">
+                    <span class="card-price-label">Starts from</span>
+                    $720/person
+                  </div>
+                  <a href="#enquiry" class="card-link" aria-label="Plan trip to Fairy Meadows">
+                    Plan Trip
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Spot 3: Lahore Fort -->
+            <article class="card">
+              <div class="card-img-wrap">
+                <img src="images/lahore_fort.png" alt="Mughal arches at the historical Lahore Fort" class="card-img" loading="lazy">
+                <span class="card-tag">Historical Punjab</span>
+              </div>
+              <div class="card-body">
+                <div class="card-meta">3 Days Trip &bull; ★ 4.7 Rating</div>
+                <h3 class="card-title">Historic Lahore: Mughal Splendor</h3>
+                <p class="card-text">Wander through the lanes of the ancient Walled City, visit the grand Badshahi Mosque, and explore the ornate passageways of Lahore Fort.</p>
+                <div class="card-footer">
+                  <div class="card-price">
+                    <span class="card-price-label">Starts from</span>
+                    $380/person
+                  </div>
+                  <a href="#enquiry" class="card-link" aria-label="Plan trip to Lahore">
+                    Plan Trip
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <!-- Narrative Travel Story -->
+        <article class="narrative" id="heritage" aria-labelledby="heritage-title">
+          <span class="section-tagline">History &amp; Culture</span>
+          <h2 id="heritage-title">A Land of Deep History and Open Hearts</h2>
+          
+          <p class="narrative-quote">
+            "For centuries, this land has stood as a crossroads of civilizations where explorers, traders, and dynasties left behind an epic story."
+          </p>
+          
+          <p>
+            Beyond the high mountains, Pakistan's true heart lies in its hospitality. Whether sharing a hot cup of chai in a quiet village or having lunch in a home in Lahore, the warmth of the people leaves a lasting impression on everyone who visits.
+          </p>
+          
+          <p>
+            Explore archaeological sights spanning ancient Mohenjo-daro to Gandhara Buddhist centers in Taxila. A trip here is like walking through different chapters of human history.
+          </p>
+
+          <div class="narrative-gallery">
+            <img src="images/lahore_fort.png" alt="Sandstone arches and details of Lahore Fort" loading="lazy">
+            <img src="images/hunza_valley.png" alt="Sunset across Hunza river basin" loading="lazy">
+          </div>
+
+          <p>
+            Whether you want to climb mountains, explore historical sights, or just enjoy nature, Pakistan offers an authentic travel experience.
+          </p>
+        </article>
+
+      </div>
+
+      <!-- Right Column Sidebar Widgets -->
+      <aside class="sidebar">
+        
+        <!-- Live Weather Forecast -->
+        <div class="widget weather-widget">
+          <h3 class="widget-title" style="border:none;">Hunza Valley Weather</h3>
+          <div class="weather-body">
+            <div>
+              <span class="weather-temp">18&deg;C</span>
+              <span class="weather-details">Gilgit-Baltistan</span>
+            </div>
+            <svg class="weather-icon" viewBox="0 0 24 24">
+              <path d="M19.36 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.64-4.96z"/>
+            </svg>
+          </div>
+          <p class="weather-desc">Sunny &amp; Clear &bull; Great time for scenic treks.</p>
+        </div>
+
+        <!-- Travel Guide Widget with Info Tabs -->
+        <div class="widget" id="guide">
+          <h3 class="widget-title">Travel Info Guide</h3>
+          
+          <div class="tabs-nav" role="tablist">
+            <button class="tab-trigger active" role="tab" aria-selected="true" aria-controls="weather-pane" id="btn-weather">Weather</button>
+            <button class="tab-trigger" role="tab" aria-selected="false" aria-controls="culture-pane" id="btn-culture">Culture</button>
+            <button class="tab-trigger" role="tab" aria-selected="false" aria-controls="tips-pane" id="btn-tips">Tips</button>
+          </div>
+
+          <!-- Tab Content Panes -->
+          <div class="tab-pane active" id="weather-pane" role="tabpanel" aria-labelledby="btn-weather">
+            <ul class="info-items">
+              <li class="info-row">
+                <span class="info-icon">🌤</span>
+                <div class="info-desc"><strong>Spring (Mar - May):</strong> Wildflowers bloom in the north. Mild, comfortable days.</div>
+              </li>
+              <li class="info-row">
+                <span class="info-icon">☀️</span>
+                <div class="info-desc"><strong>Summer (Jun - Aug):</strong> Ideal time for high treks in Karakoram and Fairy Meadows.</div>
+              </li>
+              <li class="info-row">
+                <span class="info-icon">🍁</span>
+                <div class="info-desc"><strong>Autumn (Sep - Nov):</strong> Golden trees fill the northern valleys. Very photogenic.</div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="tab-pane" id="culture-pane" role="tabpanel" aria-labelledby="btn-culture">
+            <ul class="info-items">
+              <li class="info-row">
+                <span class="info-icon">🤝</span>
+                <div class="info-desc"><strong>Hospitality:</strong> Guests are highly respected. Expect locals to offer chai or directions.</div>
+              </li>
+              <li class="info-row">
+                <span class="info-icon">🧣</span>
+                <div class="info-desc"><strong>Dress Code:</strong> Modest outfits are best, especially in rural valleys and religious spots.</div>
+              </li>
+              <li class="info-row">
+                <span class="info-icon">💬</span>
+                <div class="info-desc"><strong>Language:</strong> Urdu is Urdu but English is spoken in cities and hotels.</div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="tab-pane" id="tips-pane" role="tabpanel" aria-labelledby="btn-tips">
+            <ul class="info-items">
+              <li class="info-row">
+                <span class="info-icon">💳</span>
+                <div class="info-desc"><strong>Money:</strong> Cash (PKR) is essential outside big cities. Keep cash for local spots.</div>
+              </li>
+              <li class="info-row">
+                <span class="info-icon">📱</span>
+                <div class="info-desc"><strong>Connectivity:</strong> Pick up a local SIM card in cities for steady internet.</div>
+              </li>
+              <li class="info-row">
+                <span class="info-icon">🚗</span>
+                <div class="info-desc"><strong>Travel:</strong> Northern roads require locally driven jeeps or experienced drivers.</div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Plan Trip Enquiry Form -->
+        <div class="widget" id="enquiry">
+          <h3 class="widget-title">Plan Your Safar</h3>
+          <form id="enquiry-form" class="form">
+            <div class="field">
+              <label for="name" class="label">Name</label>
+              <input type="text" id="name" class="input" placeholder="Your name" required>
+            </div>
+            <div class="field">
+              <label for="email" class="label">Email Address</label>
+              <input type="email" id="email" class="input" placeholder="Your email address" required>
+            </div>
+            <div class="field">
+              <label for="destination" class="label">Valleys / Cities of Interest</label>
+              <input type="text" id="destination" class="input" placeholder="e.g. Hunza, Lahore" required>
+            </div>
+            <div class="field">
+              <label for="notes" class="label">Trip Details</label>
+              <textarea id="notes" class="input" placeholder="e.g. Travel dates, group size, preferences..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="margin-top: 0.5rem; width: 100%;">Send Request</button>
+          </form>
+        </div>
+
+      </aside>
+
+    </div>
+
+  </main>
+
+  <!-- Site Footer Landmark -->
+  <footer class="footer">
+    <div class="footer-columns">
+      
+      <!-- Logo column -->
+      <div>
+        <a href="#hero" class="footer-logo">
+          <div class="logo-circle" aria-hidden="true"></div>
+          <span>Safar-e-Pakistan</span>
+        </a>
+        <p class="footer-desc">Promoting responsible travels and sharing the historic depth, culture, and natural beauty of Pakistan.</p>
+      </div>
+
+      <!-- Quick links -->
+      <div>
+        <h4 class="footer-title">Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="#hero">Home Base</a></li>
+          <li><a href="#destinations">Travel Spots</a></li>
+          <li><a href="#heritage">Our Heritage</a></li>
+          <li><a href="#guide">Info Guide</a></li>
+          <li><a href="#enquiry">Plan Safar</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact details -->
+      <div>
+        <h4 class="footer-title">Travel Desk</h4>
+        <div class="footer-contacts">
+          <p>📍 Safar House, Blue Area, Islamabad</p>
+          <p>📞 +92-51-1234567</p>
+          <p>✉️ travel@safar-pakistan.com</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Meta row -->
+    <div class="footer-meta">
+      <p>&copy; 2026 Safar-e-Pakistan. All rights reserved.</p>
+      <button class="scroll-top" id="scroll-top" aria-label="Scroll to top of page">
+        <svg viewBox="0 0 24 24">
+          <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+      </button>
+    </div>
+  </footer>
+
+  <!-- Confirmation Success Modal -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-headline">
+    <div class="modal-card">
+      <div class="modal-badge" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+          <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+          <polyline points="22 4 12 14.01 9 11.01"></polyline>
+        </svg>
+      </div>
+      <h3 class="modal-title" id="modal-headline">Request Received!</h3>
+      <p class="modal-text">Shukriya! Our custom travel experts will reach out to you within 24 hours to design your dream Safar.</p>
+      <button class="btn btn-primary" id="modal-close" style="width: 100%;">Perfect, Thank You</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
